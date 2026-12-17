@@ -6,7 +6,9 @@
 
 ## Tools
 
-Our first tools are on their way. Watch this page, or follow lucidbit labs on GitHub to hear when they land.
+| Tool | What it does |
+| --- | --- |
+| [**Argus**](https://github.com/lucidbit/argus-scan) | An offline command-line tool that detects agentic attacks in web access logs. It flags suspected AI-agent attacks, ranks suspicious visits and shows the evidence behind each finding. Download a ready-made binary for Windows, Linux or macOS from its [releases page](https://github.com/lucidbit/argus-scan/releases). |
 
 ## How we publish
 
