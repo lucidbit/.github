@@ -1,12 +1,12 @@
-# LucidBit Labs
+# lucidbit labs
 
 **Open security tools from a human-led security research team.**
 
-[LucidBit Labs](https://lucidbitlabs.com) finds and proves exploitable vulnerabilities in AI agents and LLM applications, blockchains, web and mobile apps, kernels and firmware. This is where we publish the tools we build along the way, free to use under the Apache 2.0 license.
+[lucidbit labs](https://lucidbitlabs.com) finds and proves exploitable vulnerabilities in AI agents and LLM applications, blockchains, web and mobile apps, kernels and firmware. This is where we publish the tools we build along the way, free to use under the Apache 2.0 license.
 
 ## Tools
 
-Our first tools are on their way. Watch this page, or follow LucidBit Labs on GitHub to hear when they land.
+Our first tools are on their way. Watch this page, or follow lucidbit labs on GitHub to hear when they land.
 
 ## How we publish
 
@@ -20,4 +20,4 @@ Our first tools are on their way. Watch this page, or follow LucidBit Labs on Gi
 - **Found a security problem in one of our tools?** Report it privately through the repository's **Security** tab instead of a public issue.
 - **Need a security assessment?** Visit [lucidbitlabs.com](https://lucidbitlabs.com), read our [research](https://lucidbitlabs.com/research/), or [contact us](https://lucidbitlabs.com/contact/).
 
-<sub>The LucidBit name and logo belong to LucidBit Labs Ltd. and are not covered by the tools' open-source licenses.</sub>
+<sub>The lucidbit name and logo belong to lucidbit labs Ltd. and are not covered by the tools' open-source licenses.</sub>
