@@ -1,6 +1,6 @@
 # lucidbit labs
 
-**Open security tools from our research and engineering team.**
+**Open security tools from our research and engineering teams.**
 
 [lucidbit labs](https://lucidbitlabs.com) finds and proves exploitable vulnerabilities in AI agents and LLM applications, blockchains, web and mobile apps, kernels and firmware. This is where we publish the tools we build along the way, free to use under the Apache 2.0 license.
 
